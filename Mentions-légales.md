@@ -1,5 +1,3 @@
-# Mentions légales
-
 Le site decp.info est édité par Colin Maudry, inscrit au répertoire SIRENE sous le numéro 812 231 132, dont le siège social est situé à Rennes, et dont l'adresse email est colin@maudry.com.
 
 Le site est hébergé en France par :
